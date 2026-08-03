@@ -1,0 +1,4 @@
+# 复制本文件为 wifi_config.txt，并填入你的 WiFi 信息
+# 第一行：WiFi 名称；第二行：WiFi 密码
+MyWiFiName
+MyWiFiPassword
