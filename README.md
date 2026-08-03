@@ -1,5 +1,7 @@
 # 学而思小喵掌机 · 联网天气应用
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 在学而思 ESP32 编程掌机（小喵 XiaoMiao）上显示**当前天气 + 未来三天预报**的 MicroPython 应用。
 
 ```
